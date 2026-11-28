@@ -16,8 +16,7 @@ It calculates stock returns and volatility and compares the performance of multi
 - NumPy
 ---
 ## 📈 Data Source
-⚠️ This project uses **synthetic (simulated) financial data** generated to mimic real market behavior.  
-No real market data (e.g., Yahoo Finance) is used.
+Historical daily prices for AAPL, MSFT, and TSLA are collected using 'yfinance'.
 ---
 ## 📊 Example Output
 ![Stock Price Chart](images/cumulative.png)
